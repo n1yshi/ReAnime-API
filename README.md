@@ -1,4 +1,4 @@
-# Anikoto API
+# ReAnime API
 
 JS provider for Anikoto/Megaplay/VidWish anime streams with search, episode listing, and stream extraction.
 
