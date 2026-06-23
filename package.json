@@ -1,0 +1,7 @@
+{
+  "name": "anikoto-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "description": "Anikoto/Megaplay/VidWish anime stream provider with search, episodes, and HLS extraction"
+}
